@@ -1,0 +1,135 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sneakers</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="mobile-menu" id="mobileMenu">
+      <img src="images/close.png" class="close-icon" id="closeMenu" />
+
+      <a href="#">Collections</a>
+      <a href="#">Men</a>
+      <a href="#">Women</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <header>
+      <div class="left-header">
+        <img src="images/menu.png" class="menu-icon" id="menuBtn" />
+
+        <h2>sneakers</h2>
+
+        <nav>
+          <a href="#">Collections</a>
+          <a href="#">Men</a>
+          <a href="#">Women</a>
+          <a href="#">About</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+
+      <div class="right-header">
+        <div class="cart-box">
+          <img src="images/cart.png" class="cart-icon" id="cartBtn" />
+
+          <span class="cart-count" id="cartCount">0</span>
+
+          <div class="cart" id="cart">
+            <h3>Cart</h3>
+
+            <div class="cart-content" id="cartContent">Your cart is empty.</div>
+          </div>
+        </div>
+
+        <img src="images/avatar.png" class="avatar" />
+      </div>
+    </header>
+
+    <main>
+      <div class="left-side">
+        <div class="main-image-box">
+          <img src="images/back.png" class="arrow left-arrow" id="prevBtn" />
+
+          <img src="images/sneaker.jpg" class="main-image" id="mainImage" />
+
+          <img
+            src="images/forward.png"
+            class="arrow right-arrow"
+            id="nextBtn"
+          />
+        </div>
+
+        <div class="small-images">
+          <img src="images/sneaker.jpg" class="small active" />
+          <img src="images/sneaker1.jpg" class="small" />
+          <img src="images/sneaker2.jpg" class="small" />
+          <img src="images/sneaker3.jpg" class="small" />
+        </div>
+      </div>
+
+      <div class="right-side">
+        <h4>SNEAKER COMPANY</h4>
+
+        <h1>Fall Limited Edition Sneakers</h1>
+
+        <p>
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they'll withstand everything
+          the weather can offer.
+        </p>
+
+        <div class="price-box">
+          <div class="price-left">
+            <h2>$125.00</h2>
+            <span>50%</span>
+          </div>
+
+          <del>$250.00</del>
+        </div>
+
+        <div class="buttons">
+          <div class="quantity-box">
+            <button id="minus">-</button>
+            <span id="quantity">0</span>
+            <button id="plus">+</button>
+          </div>
+
+          <button class="add-btn" id="addBtn">
+            <img src="images/cart.png" />
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose">×</button>
+
+        <img
+          src="images/back.png"
+          class="modal-arrow modal-left"
+          id="modalPrev"
+        />
+
+        <img src="images/sneaker.jpg" class="modal-image" id="modalImage" />
+
+        <img
+          src="images/forward.png"
+          class="modal-arrow modal-right"
+          id="modalNext"
+        />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
